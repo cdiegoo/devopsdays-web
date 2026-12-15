@@ -15,7 +15,7 @@ enddate: 2026-12-22T00:17:00+02:00 # The end date of your event. Leave blank if 
 
 # Leave CFP dates blank if you don't know yet, or set all three at once.
 cfp_date_start:   2026-08-09T00:00:00+02:00
-cfp_date_end:  2026-09-25T23:59:00+02:00
+cfp_date_end:  2026-10-05T23:59:00+02:00
 cfp_date_announce:  # inform proposers of status
 
 cfp_link: "https://in10t.ai/cfp/devopsdays-tlv-2026" #if you have a custom link for submitting proposals, add it here. This will control the Propose menu item as well as the "Propose" button.
@@ -53,8 +53,8 @@ event_social_youtube: "devopsdaystlv" # Change this to the youtube channel handl
 social_shares: # ["email", "twitter", "facebook", "linkedin"]
 
 nav_elements: # List of pages you want to show up in the navigation of your page.
-  - name: propose
-    url: https://in10t.ai/cfp/devopsdays-tlv-2026 # The url setting is optional, and only if you want the navigation to link off-site
+ # - name: propose
+ # url: https://in10t.ai/cfp/devopsdays-tlv-2026 # The url setting is optional, and only if you want the navigation to link off-site
 
  # - name: location
   - name: registration
@@ -143,6 +143,14 @@ team_members: # Name is the only required field for team members.
     linkedin: ""
     website: "https://meliopayments.com"
     image: "or-cohen.png"
+  
+  - name: "Julia Shub"
+    twitter: "JuliaVolvo"
+    employer: "Alice"
+    github: 
+    linkedin: ""
+    website: "https://alice.io"
+    image: "julia-shub.png"
 
   - name: "In Loving Memory of Ariel Moskovich"
     twitter: "relmos"
@@ -159,6 +167,11 @@ organizer_email: "tel-aviv@devopsdays.org" # Put your organizer email address he
 sponsors:
   - id: doit
     level: diamond
+
+  - id: daveio
+    level: emerald
+  - id: jfrog
+    level: emerald
     
   - id: aws
     level: platinum
@@ -166,10 +179,38 @@ sponsors:
     level: platinum
   - id: groundcover
     level: platinum
+  - id: profisea
+    level: platinum
+  - id: castai
+    level: platinum
+  - id: appsflyer
+    level: platinum
+    
   
-  - id: terasky-only
+  - id: terasky_coderabbit
+    level: gold
+  - id: innocom
+    level: gold
+  - id: datadog
+    level: gold
+  - id: komodor
+    level: gold
+  - id: echo
+    level: gold
+  - id: oracle
+    level: gold
+  - id: grafana
     level: gold
 
+  - id: dash0
+    level: silver
+  - id: harness
+    level: silver
+  - id: radar
+    level: silver
+
+  - id: iod
+    level: community
   - id: statscraft
     level: community
   - id: devopsleadersil
@@ -191,6 +232,8 @@ sponsors_accepted : "yes" # Whether you want "Become a XXX Sponsor!" link
 sponsor_levels:
   - id: diamond
     label: Diamond
+  - id: emerald
+    label: Emerald
   - id: platinum
     label: Platinum
   - id: gold
@@ -202,4 +245,4 @@ sponsor_levels:
   - id: bronze
     label: Bronze
   - id: community
-    label: Community
+    label: Community & Media Partners

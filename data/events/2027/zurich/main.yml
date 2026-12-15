@@ -1,7 +1,6 @@
 name: "2027-zurich" # The name of the event. Four digit year with the city name in lower-case, with no spaces.
 year: "2027" # The year of the event. Make sure it is in quotes.
 city: "Zurich" # The displayed city name of the event. Capitalize it.
-event_twitter: "DevOpsZH" # Change this to the twitter handle for your event such as devopsdayschi or devopsdaysmsp
 description: "Devopsdays is coming to Zurich!" # Edit this to suit your preferences
 ga_tracking_id: "UA-174260535-7" # If you have your own Google Analytics tracking ID, enter it here. Example: "UA-74738648-1"
 event_group: "Zürich"
@@ -15,11 +14,11 @@ startdate: 2027-04-14T00:00:00+02:00 # The start date of your event. Leave blank
 enddate: 2027-04-15T23:59:59+02:00 # The end date of your event. Leave blank if you don't have a venue reserved yet.
 
 # Leave CFP dates blank if you don't know yet, or set all three at once.
-#cfp_date_start: 2026-10-01T00:00:00+02:00 # start accepting talk proposals.
-#cfp_date_end: 2027-01-31T23:59:59+02:00 # close your call for proposals.
+cfp_date_start: 2026-10-01T00:00:00+02:00 # start accepting talk proposals.
+cfp_date_end: 2026-12-31T23:59:59+02:00 # close your call for proposals.
 #cfp_date_announce: 2027-02-28T00:00:00+02:00 # inform proposers of status
 
-#cfp_link: "https://sessionize.com/devopsdays-zurich-2026/" #if you have a custom link for submitting proposals, add it here. This will control the Propose menu item as well as the "Propose" button.
+cfp_link: "https://sessionize.com/devopsdays-zurich-2027/" #if you have a custom link for submitting proposals, add it here. This will control the Propose menu item as well as the "Propose" button.
 
 #registration_date_start: 2027-01-04T00:00:00+02:00 # start accepting registration. Leave blank if registration is not open yet. This will make the "Register" button appear on your "Welcome" page.
 #registration_date_end: 2027-04-14T00:00:00+02:00 # close registration. Leave blank if registration is not open yet. If you set "registration_date_start" you need a value here.
@@ -40,7 +39,6 @@ location_address: "Technikumstrasse 8, 8400 Winterthur, Switzerland" #Optional -
 event_social_linkedin: "https://www.linkedin.com/company/devopsdays-zurich/" # Change this to the url to your Linkedin group, company, or page.
 # event_social_slack: "https://join.slack.com/t/DevOpsZH/custom_shared_invite_url" # Change this to your slack invite link.
 # event_social_listserv: "https://lists.devopsdays.org/subscription?custom_listserv_invite_url" # Change this to your mailing list subscription form url.
-event_social_twitter: "DevOpsZH" # Change this to the twitter handle for your event such as devopsdayschi or devopsdaysmsp
 event_social_mastadon: "https://social.devopsdays.org/@zurich" # Change this to url to your mastadon page
 # event_social_bsky: "https://bsky.app/profile/DevOpsZH.bsky.social" # Change this to url to your bluesky page
 event_social_youtube: "DevOpsDaysZurich" # Change this to the youtube channel handle for your event such as devopsdaysrox
@@ -48,8 +46,9 @@ event_social_youtube: "DevOpsDaysZurich" # Change this to the youtube channel ha
 # event_twitter: "DevOpsZH" # This will create a traditional "Follow" twitter button. Change this to the twitter handle for your event such as devopsdayschi or devopsdaysmsp.
 
 nav_elements: # List of pages you want to show up in the navigation of your page.
- # - name: propose
+  - name: propose
   - name: location
+  - name: diversity
  # - name: registration
  # - name: program
  # - name: speakers
@@ -130,11 +129,10 @@ team_members:
   linkedin: "https://www.linkedin.com/in/moserjan/"
   image: "jan-moser.jpeg"
 - name: "Franziska Bühler"
-  bio: "<p>Franziska loves to combine her favorite topics DevOps, IT security and open source software. And that's exactly what she can pursue as an security engineer at SBB! As a former speaker at the DevOpsDays Zurich, organizer of the ModSecurity CRS Meetup Bern and an enthusiastic OWASP member, Franziska also has the opportunity to share her passion with others. When she isn't disassembling highly optimized regexes or automating security, she enjoys spending time with her family.</p>"
+  bio: "<p>I love DevOps, IT security and open source. I work as a Security Engineer at netnea, specializing in web application firewalls (WAFs) and web security. I'm a developer on the OWASP Core Rule Set (CRS), an OWASP lifetime member and a former speaker at DevOpsDays Zurich. When I'm not disassembling highly optimized regexes or automating security, I spend time with my family.</p>"
   image: "franziska-buehler.jpeg"
-  employer: "SBB CFF FFS"
+  employer: "Netnea AG"
   github: "franbuehler"
-  twitter: "@bufrasch"
   linkedin: "https://www.linkedin.com/in/franziska-buehler-bb037a163/"
 - name: "Zoltan Vitus"
   twitter: "vituszoli2"
@@ -147,6 +145,30 @@ organizer_email: "zurich@devopsdays.org" # Put your organizer email address here
 # List all of your sponsors here along with what level of sponsorship they have.
 # Check data/sponsors/ to use sponsors already added by others.
 sponsors:
+- id: cloudscalech
+  level: gold
+- id: zkb
+  level: silver
+- id: businessmap
+  level: partner
+- id: hostpoint
+  level: partner
+- id: digicomp
+  level: partner
+- id: lukasschubnell
+  level: partner
+- id: powercoders
+  level: community
+- id: belikegrace
+  level: community
+- id: girlscodetoo
+  level: community
+- id: guild42
+  level: community
+- id: zuhlke
+  level: bronze
+- id: infiniroot
+  level: bronze
 
 sponsors_accepted : "yes" # Whether you want "Become a XXX Sponsor!" link
 
